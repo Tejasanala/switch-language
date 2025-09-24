@@ -1,0 +1,132 @@
+{
+  "en": {
+    "menu": {
+      "home": "Home",
+      "learn": "Learn",
+      "selfCheck": "Self-Check",
+      "community": "Community",
+      "experts": "Experts"
+    },
+    "page": {
+      "title": "Expert Connect",
+      "subtitle": "Get guidance from healthcare professionals"
+    }
+  },
+  "hi": {
+    "menu": {
+      "home": "होम",
+      "learn": "सीखें",
+      "selfCheck": "स्वयं जांच",
+      "community": "समुदाय",
+      "experts": "विशेषज्ञ"
+    },
+    "page": {
+      "title": "विशेषज्ञ से जुड़ें",
+      "subtitle": "स्वास्थ्य विशेषज्ञों से मार्गदर्शन प्राप्त करें"
+    }
+  },
+  "te": {
+    "menu": {
+      "home": "హోమ్",
+      "learn": "నేర్చుకోండి",
+      "selfCheck": "సెల్ఫ్ చెక్",
+      "community": "సమాజం",
+      "experts": "నిపుణులు"
+    },
+    "page": {
+      "title": "నిపుణుల కనెక్ట్",
+      "subtitle": "ఆరోగ్య నిపుణుల నుండి మార్గనిర్దేశం పొందండి"
+    }
+  },
+  "ta": {
+    "menu": {
+      "home": "முகப்பு",
+      "learn": "கற்றுக்கொள்",
+      "selfCheck": "சுய பரிசோதனை",
+      "community": "சமூகம்",
+      "experts": "நிபுணர்கள்"
+    },
+    "page": {
+      "title": "நிபுணர் இணைப்பு",
+      "subtitle": "சுகாதார வல்லுநர்களிடமிருந்து வழிகாட்டுதலைப் பெறுங்கள்"
+    }
+  },
+  "kn": {
+    "menu": {
+      "home": "ಮುಖಪುಟ",
+      "learn": "ಕಲಿ",
+      "selfCheck": "ಸ್ವಯಂ ಪರಿಶೀಲನೆ",
+      "community": "ಸಮುದಾಯ",
+      "experts": "ತಜ್ಞರು"
+    },
+    "page": {
+      "title": "ತಜ್ಞರ ಸಂಪರ್ಕ",
+      "subtitle": "ಆರೋಗ್ಯ ವೃತ್ತಿಪರರಿಂದ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ"
+    }
+  },
+  "ml": {
+    "menu": {
+      "home": "ഹോം",
+      "learn": "പഠിക്കുക",
+      "selfCheck": "സ്വയം പരിശോധന",
+      "community": "സമൂഹം",
+      "experts": "വിദഗ്ധർ"
+    },
+    "page": {
+      "title": "വിദഗ്ധരെ ബന്ധപ്പെടുക",
+      "subtitle": "ആരോഗ്യ വിദഗ്ധരിൽ നിന്ന് മാർഗനിർദേശം നേടുക"
+    }
+  },
+  "gu": {
+    "menu": {
+      "home": "હોમ",
+      "learn": "શીખો",
+      "selfCheck": "સેલ્ફ ચેક",
+      "community": "સમુદાય",
+      "experts": "નિષ્ણાતો"
+    },
+    "page": {
+      "title": "વિશેષજ્ઞ કનેક્ટ",
+      "subtitle": "હેલ્થકેર વ્યાવસાયિકો પાસેથી માર્ગદર્શન મેળવો"
+    }
+  },
+  "mr": {
+    "menu": {
+      "home": "मुख्यपृष्ठ",
+      "learn": "शिका",
+      "selfCheck": "स्वयं तपासणी",
+      "community": "समुदाय",
+      "experts": "तज्ञ"
+    },
+    "page": {
+      "title": "तज्ञ कनेक्ट",
+      "subtitle": "आरोग्य तज्ञांकडून मार्गदर्शन मिळवा"
+    }
+  },
+  "bn": {
+    "menu": {
+      "home": "হোম",
+      "learn": "শিখুন",
+      "selfCheck": "সেলফ চেক",
+      "community": "কমিউনিটি",
+      "experts": "বিশেষজ্ঞরা"
+    },
+    "page": {
+      "title": "বিশেষজ্ঞ সংযোগ",
+      "subtitle": "স্বাস্থ্যসেবা পেশাদারদের থেকে নির্দেশনা পান"
+    }
+  },
+  "ur": {
+    "menu": {
+      "home": "ہوم",
+      "learn": "سیکھیں",
+      "selfCheck": "سیلف چیک",
+      "community": "کمیونٹی",
+      "experts": "ماہرین"
+    },
+    "page": {
+      "title": "ماہر سے رابطہ",
+      "subtitle": "صحت کے ماہرین سے رہنمائی حاصل کریں"
+    }
+  }
+}
